@@ -1,56 +1,59 @@
 # Essie — Esther Kihara's Professional Portfolio
 
-A personal portfolio website for **Esther Kihara**, a hospitality professional working across the crafts of coffee and mixology.
+A responsive personal portfolio for **Esther Kihara**, a hospitality professional working across coffee and mixology.
 
-The website will present Esther's professional identity, creative work, expertise and experience in a warm, elegant and memorable way.
+**Brand line:** The Art of Every Pour.
 
-## Brand direction
+## Experience
 
-**The Art of Every Pour.**
+- Editorial hero introducing Esther and her two disciplines.
+- About section using Esther's supplied photographs.
+- Signature glass expertise panels for coffee and mixology.
+- Product-focused visual gallery with an image lightbox.
+- Journey and contact sections ready for verified details.
+- Mobile navigation, scroll reveals, reduced-motion support and responsive layouts.
 
-The portfolio brings together two complementary disciplines:
+## Visual direction
 
-- **Coffee craft** — espresso, brewing, latte art and milk texturing.
-- **Mixology** — cocktail creation, flavour, garnishing and presentation.
+**Warm Luxury Glass / Warm Editorial Glassmorphism.** Warm ivory, espresso, mocha, bronze and champagne form the palette. Frosted glass is reserved for the expertise panels. Typography pairs Cormorant Garamond with DM Sans.
 
-The visual direction is **Warm Luxury Glass**: an editorial, photography-led experience using warm ivory, espresso, mocha, bronze and champagne tones. Frosted glass is reserved for the signature expertise panels rather than applied to every section.
+### Photography policy
 
-## Planned experience
+Esther's own photographs are used for her identity. Temporary stock imagery is used only for drink/product still lifes: coffee, cappuccino, latte art, cocktails and glassware. The temporary gallery is explicitly labelled as illustrative; it must not imply that stock drinks are Esther's own creations. Replace these images with Esther's original work as it becomes available.
 
-1. **Home** — Esther's introduction, professional identity and primary calls to action.
-2. **About** — her story, approach to hospitality and professional philosophy.
-3. **Expertise** — distinctive glass panels for coffee craft and mixology.
-4. **Creations** — a curated gallery of professional work.
-5. **Experience** — verified work history, training and qualifications.
-6. **Contact** — social profiles and direct contact options.
+## Run locally
 
-## Design principles
+This is a lightweight static site with no build step.
 
-- Mobile-first layouts, refined further for larger screens.
-- Warm, confident and approachable visual identity.
-- Strong editorial typography and deliberate whitespace.
-- Authentic professional photography supplied for Esther; no invented credentials or achievements.
-- Selective glassmorphism with readable text and accessible contrast.
-- Subtle, purposeful motion that supports the content rather than distracting from it.
-- Touch-friendly interactions, keyboard accessibility and reduced-motion support.
-- Responsive, optimized images and attention to loading performance.
+1. Clone the repository.
+2. Open the folder in a terminal.
+3. Run a local static server, for example:
 
-## Current status
+```bash
+python -m http.server 5173
+```
 
-**Planning / initial repository setup.**
+4. Visit http://localhost:5173.
 
-The design direction and initial site structure have been established. Implementation will follow once the project setup and Esther's approved profile content and photographs are available.
+You can also open `index.html` directly, although a local server is recommended.
 
-No employers, qualifications, awards, work history or years of experience should be published until verified.
+## Content still to confirm
 
-## Planned technology
+- Esther's approved biography and professional story.
+- Work history, training, qualifications and achievements.
+- Preferred contact email, phone/WhatsApp and social links.
+- Original coffee and cocktail portfolio photographs.
 
-The implementation approach will be confirmed before development. The current direction favours a lightweight, responsive frontend with reusable components and maintainable styling.
+No employers, qualifications, awards, years of experience or achievements have been invented. Contact currently uses a generic email action until Esther's preferred address is supplied.
 
-## Content and assets
+## Image credits and licensing
 
-Professional photographs are available and will be added to the project when supplied. Profile details, experience, links and contact information will be confirmed before publication.
+Temporary coffee and cocktail imagery is served from Unsplash image CDN URLs. Confirm each image's current Unsplash licence and retain source details before commercial publication. Esther's portraits are loaded from this repository.
 
-## Development
+## Accessibility and performance
 
-Setup and run instructions will be added after the application framework and project scripts are established.
+- Semantic sections and descriptive image alternatives.
+- Keyboard-operable gallery and navigation controls.
+- Reduced-motion preference support.
+- Lazy loading for below-the-fold imagery.
+- Responsive layouts and touch-friendly mobile navigation.
