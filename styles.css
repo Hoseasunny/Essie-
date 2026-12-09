@@ -316,3 +316,81 @@ footer{padding:30px 6.5%;background:#1b110d}footer .logo{font-size:38px}
 @media (prefers-reduced-motion:reduce){
   .hero-photo{transform:none}
 }
+
+
+/* ESSIE interaction polish — tactile, responsive and quietly expressive */
+:where(a,button){-webkit-tap-highlight-color:transparent}
+:where(a,button):focus-visible{outline:2px solid var(--bronze);outline-offset:5px}
+.button,.nav-cta,.circle-link,.inline-link,.gallery-tile,.menu-toggle{
+  -webkit-tap-highlight-color:transparent;
+}
+.button{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  transform:translateZ(0);
+  transition:transform .32s var(--ease),box-shadow .32s var(--ease),background-color .32s,color .32s,border-color .32s;
+}
+.button:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  top:-80%;
+  left:-55%;
+  width:34%;
+  height:260%;
+  transform:rotate(24deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.34),transparent);
+  transition:left .7s var(--ease);
+  pointer-events:none;
+}
+.button:hover:before{left:125%}
+.button:hover{transform:translateY(-4px);box-shadow:inset 0 1px rgba(255,255,255,.2),0 16px 30px rgba(30,17,10,.22)}
+.button:active{transform:translateY(-1px) scale(.975);box-shadow:inset 0 2px 7px rgba(30,17,10,.16),0 4px 10px rgba(30,17,10,.12)}
+.button span{display:inline-block;transition:transform .32s var(--ease)}
+.button:hover span{transform:translate(4px,-2px)}
+.button-quiet:hover{background:rgba(255,255,255,.12);border-color:var(--champagne)}
+.button-light:hover{background:#fffaf2;color:var(--espresso)}
+.nav>a:not(.nav-cta){transition:color .25s ease}
+.nav>a:not(.nav-cta):hover{color:var(--bronze)}
+.nav>a:not(.nav-cta):after{transform-origin:left;transition:width .35s var(--ease)}
+.nav-cta{position:relative;overflow:hidden;transition:background .3s,color .3s,border-color .3s,transform .3s,box-shadow .3s}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 9px 20px rgba(56,39,31,.14)}
+.nav-cta span{display:inline-block;transition:transform .3s var(--ease)}
+.nav-cta:hover span{transform:translate(3px,-3px)}
+.inline-link{position:relative;transition:color .25s,border-color .25s;gap:16px}
+.inline-link span{display:inline-block;transition:transform .3s var(--ease)}
+.inline-link:hover{color:var(--bronze);border-color:var(--espresso)}
+.inline-link:hover span{transform:translate(4px,-3px)}
+.circle-link{will-change:transform}
+.circle-link:active{transform:scale(.92) rotate(45deg)}
+.hero-bottom a,footer>a:not(.logo){position:relative;transition:color .25s}
+.hero-bottom a:after,footer>a:not(.logo):after{
+  content:"";
+  position:absolute;
+  left:0;right:0;bottom:-5px;
+  height:1px;
+  background:currentColor;
+  transform:scaleX(0);
+  transform-origin:right;
+  transition:transform .35s var(--ease);
+}
+.hero-bottom a:hover,footer>a:not(.logo):hover{color:var(--champagne)}
+.hero-bottom a:hover:after,footer>a:not(.logo):hover:after{transform:scaleX(1);transform-origin:left}
+.gallery-tile{transition:transform .5s var(--ease),box-shadow .5s var(--ease),filter .5s}
+.gallery-tile:active{transform:scale(.985)}
+.menu-toggle{border-radius:50%;transition:background .25s,transform .25s}
+.menu-toggle:hover{background:rgba(167,124,80,.13)}
+.menu-toggle:active{transform:scale(.92)}
+@media(hover:none){
+  .button:hover{transform:none}
+  .button:hover:before{left:-55%}
+  .nav-cta:hover{transform:none;box-shadow:none}
+  .inline-link:hover span,.nav-cta:hover span{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .button,.button:before,.button span,.nav-cta,.nav-cta span,.inline-link,.inline-link span,
+  .nav>a:not(.nav-cta),.nav>a:not(.nav-cta):after,.hero-bottom a:after,footer>a:not(.logo):after,
+  .gallery-tile,.menu-toggle{transition:none!important}
+  .button:hover,.button:active,.nav-cta:hover,.menu-toggle:active,.gallery-tile:active{transform:none}
+}
